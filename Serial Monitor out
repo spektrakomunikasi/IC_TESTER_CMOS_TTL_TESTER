@@ -1,0 +1,16 @@
+╔════════════════════════════════════════════╗
+║   AUTO DETECT IC TYPE & PIN COUNT         ║
+╠════════════════════════════════════════════╣
+║ Step 1: Detecting IC Pin Count...        ║
+║ Step 2: Configuring pin mapping...       ║
+║ Step 3: Verifying IC power...            ║
+║ Step 4: Identifying IC type...           ║
+║                                          ║
+║ DETECTION RESULTS:                      ║
+║ Pin Count: 14 pins                      ║
+║ Type: 14-pin DIP (TTL Standard)        ║
+║ Voltage: 5.00 V                         ║
+║ Current: 12.5 mA                        ║
+║                                          ║
+║ IC Successfully Detected!               ║
+╚════════════════════════════════════════════╝
