@@ -1,0 +1,4 @@
+1. Insert IC into ZIF Socket (align Pin 1)
+2. Open Serial Monitor (9600 baud)
+3. Type: 1 (Auto Detect)
+4. System identifies IC pin count automatically!
